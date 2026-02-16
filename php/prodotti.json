@@ -1,0 +1,38 @@
+{
+    "carne": [
+        {
+            "nome": "Fiorentina",
+            "prezzo": "52",
+            "categoria": "carne"
+        },
+        {
+            "nome": "Bistecca",
+            "prezzo": "23",
+            "categoria": "carne"
+        }
+    ],
+    "surgelato": [
+        {
+            "nome": "Maria",
+            "prezzo": "10",
+            "categoria": "surgelato"
+        }
+    ],
+    "bevanda": [
+        {
+            "nome": "Vodka",
+            "prezzo": "7",
+            "categoria": "bevanda"
+        },
+        {
+            "nome": "Gin",
+            "prezzo": "17",
+            "categoria": "bevanda"
+        },
+        {
+            "nome": "Jagermeister",
+            "prezzo": "20",
+            "categoria": "bevanda"
+        }
+    ]
+}

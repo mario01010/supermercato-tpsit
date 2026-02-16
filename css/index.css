@@ -1,0 +1,313 @@
+/* style.css - Minimalist User Page (Dark Mode) */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: #000000;
+    color: #f5f5f7;
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+form {
+    max-width: 600px;
+    width: 100%;
+    background: #1c1c1e;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    border: 1px solid #2c2c2e;
+}
+
+/* Form elements */
+input[type="text"] {
+    width: 100%;
+    padding: 12px 0;
+    margin-bottom: 25px;
+    border: none;
+    border-bottom: 1px solid #3a3a3c;
+    background: transparent;
+    color: #ffffff;
+    font-size: 16px;
+    font-family: inherit;
+    transition: border-color 0.2s;
+    border-radius: 0;
+    -webkit-appearance: none;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-bottom-color: #0a84ff;
+}
+
+input[type="text"]::placeholder {
+    color: #636366;
+    font-size: 16px;
+}
+
+/* Labels for text inputs */
+input[type="text"] + label,
+/* Se vuoi label esplicite, aggiungi questo: */
+form > label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #f5f5f7;
+    margin-bottom: 5px;
+}
+
+/* Product section */
+legend {
+    font-size: 20px;
+    font-weight: 500;
+    color: #ffffff;
+    margin: 20px 0 25px;
+    padding-top: 15px;
+    border-top: 1px solid #2c2c2e;
+    width: 100%;
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 20px 0 15px;
+    color: #98989e;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Checkbox styling */
+input[type="checkbox"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #3a3a3c;
+    border-radius: 6px;
+    background: transparent;
+    margin-right: 10px;
+    vertical-align: middle;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+input[type="checkbox"]:checked {
+    background: #0a84ff;
+    border-color: #0a84ff;
+    position: relative;
+}
+
+input[type="checkbox"]:checked::after {
+    content: '';
+    position: absolute;
+    left: 5px;
+    top: 1px;
+    width: 6px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+input[type="checkbox"]:hover {
+    border-color: #0a84ff;
+}
+
+/* Product text */
+input[type="checkbox"] + br + * {
+    /* Styling for text after checkbox */
+}
+
+/* Product price */
+input[type="checkbox"] ~ text {
+    /* Non funziona direttamente, meglio gestire con classi o struttura */
+}
+
+/* Per gestire meglio la visualizzazione dei prodotti */
+form input[type="checkbox"] {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+form input[type="checkbox"] + text {
+    color: #f5f5f7;
+    font-size: 16px;
+}
+
+/* Euro symbol and price */
+form br + input[type="checkbox"] {
+    /* Per distanziare i prodotti */
+}
+
+/* Button */
+button {
+    background: #0a84ff;
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    border-radius: 980px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-top: 30px;
+    width: fit-content;
+    min-width: 180px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+button:hover {
+    background: #0071e3;
+    transform: scale(1.02);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Empty catalog message */
+body > form > p,
+body > form > div,
+form > :last-child:not(button) {
+    text-align: center;
+    color: #8e8e93;
+    font-size: 16px;
+    padding: 30px 0;
+    background: #2c2c2e;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+/* Product items container - se vuoi aggiungere un contenitore */
+.prodotti-container {
+    background: #2c2c2e;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+/* Product line styling */
+form input[type="checkbox"] + text {
+    display: inline-block;
+    margin-left: 5px;
+}
+
+/* Per rendere più leggibile la lista prodotti */
+form h3:first-of-type {
+    margin-top: 0;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    form {
+        padding: 30px 20px;
+    }
+    
+    legend {
+        font-size: 18px;
+    }
+    
+    button {
+        width: 100%;
+    }
+    
+    input[type="checkbox"] {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+/* Animazione fade-in */
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1c1c1e;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #3a3a3c;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #48484a;
+}
+
+.prodotti-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.categoria {
+    background: #2c2c2e;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.prodotti-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.prodotto-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.prodotto-item:hover {
+    background: #3a3a3c;
+}
+
+.prodotto-item label {
+    color: #f5f5f7;
+    font-size: 16px;
+    cursor: pointer;
+    flex: 1;
+}
+
+.empty-catalogo {
+    text-align: center;
+    color: #8e8e93;
+    font-size: 18px;
+    padding: 40px 20px;
+    background: #2c2c2e;
+    border-radius: 12px;
+    margin: 20px 0;
+}

@@ -1,4 +1,4 @@
-<?
+<?php
 class Prodotto{
     private $nome;
     private $prezzo;
@@ -10,27 +10,27 @@ class Prodotto{
         $this->categoria = $categoria;
     }
 
-    public function getNome($nome){
+    public function setNome($nome){
         $this->nome = $nome;
     }
 
-    public function getPrezzo($prezzo){
+    public function setPrezzo($prezzo){
         $this->prezzo = $prezzo;
     }
 
-    public function getCategoria($categoria){
+    public function setCategoria($categoria){
         $this->categoria = $categoria;
     }
 
-    public function setNome(){
+    public function getNome(){
         return $this->nome;
     }
 
-    public function setPrezzo(){
+    public function getPrezzo(){
         return $this->prezzo;
     }
 
-    public function setCategoria(){
+    public function getCategoria(){
         return $this->categoria;
     }
 }
